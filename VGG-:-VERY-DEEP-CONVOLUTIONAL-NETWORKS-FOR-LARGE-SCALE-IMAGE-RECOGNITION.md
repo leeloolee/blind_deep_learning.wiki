@@ -8,3 +8,4 @@ Our main contribution is a thorough evaluation of networks of **increasing depth
 These findings were the basis of our ImageNet Challenge 2014 submission, where our team secured the first and the second places in the localisations generalise well to other datasets, where they achieve state-of-the art results.
 
 We have made our two best-performing ConvNet models publicly available to fascilitate further research on the use of deep visual representation in computer vision
+
