@@ -9,3 +9,6 @@ These findings were the basis of our ImageNet Challenge 2014 submission, where o
 
 We have made our two best-performing ConvNet models publicly available to fascilitate further research on the use of deep visual representation in computer vision
 
+
+![ConvNet configuration](https://github.com/leeloolee/blind_deep_learning/blob/master/%EC%A3%BC%EC%84%9D%202020-09-09%20160543.png?raw=true)
+
